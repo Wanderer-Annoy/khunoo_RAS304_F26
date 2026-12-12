@@ -1110,35 +1110,37 @@ as part of<br>
 for<br>
 <font size="5">Team 105</font><br>
 
-**Updated: December 2026**
+<strong>Updated: December 2026</strong>
 </center>
 
 <h2 id="introduction">Introduction</h2>
 <ul>
 <li>This is the individual hardware datasheet and final project documentation repository for <strong>Khun Oo</strong> on <strong>Team 105</strong> for <strong>RAS 304</strong> (Embedded Systems).</li>
-<li>It presents the hardware design progression for the <strong>Data Collection Board v1.1</strong>—including schematic updates, PCB revisions, DRC reports, and firmware/MCC files—with links to the <a href="https://ras304-f26-105.github.io/RAS304-F26-105/">Team 105 Report Website</a> and <a href="https://embedded-systems-design.github.io/EGR304TeamFinal/">Team Report</a>.</li>
+<li>It presents the hardware and firmware progression for the <strong>Data Collection Board v1.1</strong>—including schematic updates, PCB revisions, DRC reports, and PIC MCC/C modules—with links to the <a href="https://ras304-f26-105.github.io/RAS304-F26-105/">Team 105 Report Website</a> and <a href="https://embedded-systems-design.github.io/EGR304TeamFinal/">Team Report</a>.</li>
 </ul>
 <h3 id="project-summary">Project Summary</h3>
 <ul>
-<li><strong>Final Design &amp; Workflow:</strong> Developed and version-controlled in Git and VS Code, covering <code>Data_Collection_Board_v1_1_Revised.zip</code> (KiCad schematic/PCB files, PDFs, Gerbers, <code>DRC.rpt</code>, and fix notes) and <code>DataCollection_MCC.zip</code> (PIC MCC setup and C source/header files for LiDAR, motor, console, and scan math).</li>
+<li><strong>Final Design &amp; Workflow:</strong> Developed and version-controlled in Git and VS Code, encompassing <a href="Data_Collection_Board_v1_1_Revised.zip">Data_Collection_Board_v1_1_Revised.zip</a> (KiCad schematic/PCB files, PDFs, Gerbers, <code>DRC.rpt</code>, and fix notes) and <a href="DataCollection_MCC.zip">DataCollection_MCC.zip</a> (PIC MCC setup and C source/header files for LiDAR, motor, console, and scan math).</li>
 <li><strong>Team &amp; System Context:</strong> Aligned with <strong>Team 105</strong>'s system architecture and final report requirements so power rails, sensing/actuation interfaces, and verification artifacts remain consistent across individual and team pages.</li>
 </ul>
 <h3 id="my-contribution-reflection">My Contribution &amp; Reflection</h3>
 <ul>
 <li><strong>Team Communication &amp; Alignment:</strong> Communication gaps across the team around power expectations and interface assumptions created ambiguity during hardware revisions.</li>
 <li><strong>9 V vs. 5 V Power Assumption:</strong> Because of that miscommunication, I initially assumed the board would only receive a 9 V supply and overlooked supporting a 5 V rail option, prompting a schematic change.</li>
-<li><strong>Schematic &amp; PCB Revision Impact:</strong> Updating the schematic to address the voltage assumption also required revising the PCB layout (<code>Data_Collection_Board_v1_1_Revised.zip</code>) and re-running design rule checks (<code>DRC.rpt</code>).</li>
-<li><strong>Breadboard vs. Cost Takeaway:</strong> While the PCB went through revision and verification, prototyping and finishing validation on a breadboard also highlighted how existing on-hand materials can keep project cost at zero dollars when budget and schedule constraints tighten.</li>
+<li><strong>Schematic &amp; PCB Revision Impact:</strong> Updating the schematic to address the voltage assumption also required revising the PCB layout (<a href="Data_Collection_Board_v1_1_Revised.zip">Data_Collection_Board_v1_1_Revised.zip</a>) and re-running design rule checks (<code>DRC.rpt</code>).</li>
+<li><strong>Breadboard vs. Cost Takeaway:</strong> While the PCB went through revision and verification, prototyping and finishing validation on a breadboard highlighted how existing on-hand materials can keep project cost at zero dollars when budget and schedule constraints tighten.</li>
 <li><strong>Key Takeaway:</strong> Verifying power rails, supply options, and subsystem interfaces early with teammates prevents late-stage schematic and PCB rework.</li>
 </ul>
 <h3 id="datasheet-sections-navigation">Datasheet Sections &amp; Navigation</h3>
 <ul>
-<li><strong>Block Diagram:</strong> Final hardware block diagram, team/system alignment, how each block satisfies product requirements, and repository-hosted source/image archives.</li>
-<li><strong>Component Selection &amp; MCC:</strong> Major components selected, design trade-offs, and PIC MCC/firmware modules (<code>DataCollection_MCC.zip</code>: <code>MCC_SETUP.md</code>, <code>main.c</code>, <code>config.h</code>, <code>mcc_glue.h</code>, <code>team_stubs.c/.h</code>, <code>lidar.c/.h</code>, <code>motor.c/.h</code>, <code>console.c/.h</code>, and <code>scan_math.h</code>).</li>
-<li><strong>Power Budget:</strong> Updated power budget table using the course template, power-draw estimation notes, and the takeaway that on-hand materials could accomplish the setup at zero dollars.</li>
-<li><strong>Schematic Design &amp; PCB:</strong> Inline rasterized PNG/JPG image on the page, high-resolution PDFs (<code>Data Collection Board v1.1.pdf</code>, <code>Data Collection Board.pdf</code>), Gerber layers, DRC reports, and <code>Data_Collection_Board_v1_1_Revised.zip</code> hosted directly in the repository.</li>
-<li><strong>Hardware V2.0:</strong> Hardware Version 2.0 improvements grounded in the schematic, lessons from the 9 V/5 V power revision, and practical execution on a breadboard.</li>
-<li><strong>Resources:</strong> Repository-hosted <code>.zip</code> archives for the MPLAB X / MCC code <a href="DataCollection_MCC.zip"><em>DataCollection_MCC.zip</em></a>, revised ECAD/Gerber package <a href="Data_Collection_Board_v1_1_Revised.zip"><em>Data_Collection_Board_v1_1_Revised.zip</em></a>, and any 3D-printed part CAD files</li>
+<li><strong><a href="Block-Diagram">Block Diagram</a>:</strong> Final hardware block diagram (<code>individual-block-diagram.png</code>) and system architecture overview showing how power distribution (9 V / 5 V), sensor/LiDAR data collection, PIC microcontroller processing, motor/actuator outputs, and serial console/debug interfaces connect to satisfy Team 105 product requirements without UART5/PPS dependencies.</li>
+<li><strong><a href="02-Component-Selection">Component Selection &amp; MCC</a>:</strong> Major components selected, design trade-offs, and PIC MCC/firmware modules (<a href="DataCollection_MCC.zip">DataCollection_MCC.zip</a>: <code>MCC_SETUP.md</code>, <code>main.c</code>, <code>config.h</code>, <code>mcc_glue.h</code>, <code>team_stubs.c/.h</code>, <code>lidar.c/.h</code>, <code>motor.c/.h</code>, <code>console.c/.h</code>, and <code>scan_math.h</code>).</li>
+<li><strong><a href="03-BOM">Bill of Materials (BOM)</a>:</strong> Final component list, part numbers, and cost breakdown.</li>
+<li><strong><a href="04-Schematic">Schematic Design</a>:</strong> Rendered schematic images, high-resolution PDFs (<code>Data Collection Board v1.1.pdf</code>, <code>Data Collection Board.pdf</code>), and ECAD project archives.</li>
+<li><strong><a href="05-Power-Budget">Power Budget</a>:</strong> Updated power budget table, power-draw estimation notes, and the zero-dollar on-hand materials conclusion.</li>
+<li><strong><a href="PCB-design">PCB Design</a>:</strong> PCB layout views, Gerber layers, DRC reports, and <a href="Data_Collection_Board_v1_1_Revised.zip">Data_Collection_Board_v1_1_Revised.zip</a>.</li>
+<li><strong><a href="Hardware-V2">Hardware V2.0</a>:</strong> Version 2.0 hardware improvements grounded in the schematic, lessons from the 9 V/5 V power revision, and breadboard validation.</li>
+<li><strong><a href="Resources">Resources</a>:</strong> Repository-hosted <code>.zip</code> archives for the MPLAB X / MCC code (<a href="DataCollection_MCC.zip">DataCollection_MCC.zip</a>), revised ECAD/Gerber package (<a href="Data_Collection_Board_v1_1_Revised.zip">Data_Collection_Board_v1_1_Revised.zip</a>), and supporting project files[cite: 18, 19, 25, 26, 27, 28, 29, 46].</li>
 </ul>
 
 
