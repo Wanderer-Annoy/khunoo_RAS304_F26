@@ -19,7 +19,7 @@ for<br>
 ## Introduction
 
 - This is the individual hardware datasheet and final project documentation repository for **Khun Oo** on **Team 105** for **RAS 304** (Embedded Systems).
-- It presents the hardware and firmware progression for the **Data Collection Board v1.1**—including schematic updates, PCB revisions, DRC reports, and PIC MCC/C modules—with links to the [Team 105 Report Website](https://ras304-f26-105.github.io/RAS304-F26-105/) and [Team Report](https://embedded-systems-design.github.io/EGR304TeamFinal/).
+- It presents the hardware and firmware progression for the **Data Collection Board v1.1**—including schematic updates, PCB revisions, DRC reports, and PIC MCC/C modules—with links to the [Team 105 Report Website](https://ras304-f26-105.github.io/RAS304-F26-105/) and [Team Report](https://embedded-systems-design.github.io/EGR304TeamReport/).
 
 ### Project Summary
 
@@ -36,11 +36,11 @@ for<br>
 
 ### Datasheet Sections & Navigation
 
-- **[Block Diagram](Block-Diagram):** Final hardware block diagram (`individual-block-diagram.png`) and system architecture overview showing how power distribution (9 V / 5 V), sensor/LiDAR data collection, PIC microcontroller processing, motor/actuator outputs, and serial console/debug interfaces connect to satisfy Team 105 product requirements without UART5/PPS dependencies.
-- **[Component Selection & MCC](02-Component-Selection):** Major components selected, design trade-offs, and PIC MCC/firmware modules ([DataCollection_MCC.zip](DataCollection_MCC.zip): `MCC_SETUP.md`, `main.c`, `config.h`, `mcc_glue.h`, `team_stubs.c/.h`, `lidar.c/.h`, `motor.c/.h`, `console.c/.h`, and `scan_math.h`).
-- **[Bill of Materials (BOM)](03-BOM):** Final component list, part numbers, and cost breakdown.
-- **[Schematic Design](04-Schematic):** Rendered schematic images, high-resolution PDFs (`Data Collection Board v1.1.pdf`, `Data Collection Board.pdf`), and ECAD project archives.
-- **[Power Budget](05-Power-Budget):** Updated power budget table, power-draw estimation notes, and the zero-dollar on-hand materials conclusion.
-- **[PCB Design](PCB-design):** PCB layout views, Gerber layers, DRC reports, and [Data_Collection_Board_v1_1_Revised.zip](Data_Collection_Board_v1_1_Revised.zip).
-- **[Hardware V2.0](Hardware-V2):** Version 2.0 hardware improvements grounded in the schematic, lessons from the 9 V/5 V power revision, and breadboard validation.
-- **[Resources](Resources):** Repository-hosted `.zip` archives for the MPLAB X / MCC code ([DataCollection_MCC.zip](DataCollection_MCC.zip)), revised ECAD/Gerber package ([Data_Collection_Board_v1_1_Revised.zip](Data_Collection_Board_v1_1_Revised.zip)), and supporting project files[cite: 18, 19, 25, 26, 27, 28, 29, 46].
+- **[Block Diagram](docs/01-Block-Diagram):** Final hardware block diagram (`individual-block-diagram.png`) and system architecture overview showing how power distribution (9 V / 5 V), sensor/LiDAR data collection, PIC microcontroller processing, motor/actuator outputs, and serial console/debug interfaces connect to satisfy Team 105 product requirements without UART5/PPS dependencies.
+- **[Component Selection & MCC](docs/02-Component-Selection):** Major components selected, design trade-offs, and PIC MCC/firmware modules ([DataCollection_MCC.zip](DataCollection_MCC.zip): `MCC_SETUP.md`, `main.c`, `config.h`, `mcc_glue.h`, `team_stubs.c/.h`, `lidar.c/.h`, `motor.c/.h`, `console.c/.h`, and `scan_math.h`).
+- **[Bill of Materials (BOM)](docs/03-BOM):** Final component list, part numbers, and cost breakdown.
+- **[Schematic Design](docs/04-Schematic):** Rendered schematic images, high-resolution PDFs (`Data Collection Board v1.1.pdf`, `Data Collection Board.pdf`), and ECAD project archives.
+- **[Power Budget](docs/05-Power-Budget):** Updated power budget table, power-draw estimation notes, and the zero-dollar on-hand materials conclusion.
+- **[PCB Design](docs/PCB-design.md):** PCB layout views, Gerber layers, DRC reports, and [Data_Collection_Board_v1_1_Revised.zip](Data_Collection_Board_v1_1_Revised.zip).
+- **[Hardware V2.0](Hdocs/Hardware-V2.md):** Version 2.0 hardware improvements grounded in the schematic, lessons from the 9 V/5 V power revision, and breadboard validation.
+- **[Resources](docs/Resource.md):** Repository-hosted `.zip` archives for the MPLAB X / MCC code ([DataCollection_MCC.zip](DataCollection_MCC.zip)), revised ECAD/Gerber package ([Data_Collection_Board_v1_1_Revised.zip](Data_Collection_Board_v1_1_Revised.zip)), and supporting project files.
