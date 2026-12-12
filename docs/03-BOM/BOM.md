@@ -39,3 +39,20 @@ All remaining component selections and package sizes match the assigned KiCad fo
 | Trigger| 8-pin (TX, RX, GPIO1–5, GND) | `IDC-Header_2x05_P2.54mm_Vertical` (10-pin) | Trigger communication |
 | Laser / Scanning | 8-pin (TX, RX, GPIO1–5, GND) | `IDC-Header_2x05_P2.54mm_Vertical` (10-pin)| Laser and scanning communication |
 | Interpretation | 8-pin (TX, RX, GPIO1–5, GND) | `IDC-Header_2x05_P2.54mm_Vertical` (10-pin) | External interpretation interface |
+
+## Finalized BOM
+
+### Overview
+The Finalized Bill of Materials (BOM) documents the hardware components, part numbers, quantities, and sourcing files for the **Data Collection Board v1.1** on **Team 105** (**RAS 304**). Final system integration and validation were also completed on a breadboard or on the existing PCB(by ignoing the whole voltage regulator section) using existing on-hand parts at zero additional cost.
+
+### BOM Files & Supporting Exports
+Repository-hosted BOM files and visual captures:
+
+| File / Asset | Path in Repo | Purpose |
+| :--- | :--- | :--- |
+| Finalized Markdown BOM | `RAS304_DigiKey_BOM.md` | Table view of parts and sourcing details |
+| Finalized CSV BOM | `RAS304_DigiKey_BOM.csv` | Raw comma-separated component list for import/editing |
+| Finalized Excel BOM | `RAS304_DigiKey_BOM.xlsx` | Spreadsheet version of the DigiKey BOM |
+| BOM Capture | `BOM-Screenshot.png` | Visual snapshot of the finalized BOM table |
+| Revised ECAD Archive | `../Data_Collection_Board_v1_1_Revised.zip` | KiCad schematic, PCB, PDFs, Gerbers, and `DRC.rpt` |
+| Firmware / MCC Archive | `../DataCollection_MCC.zip` | MPLAB X / PIC MCC setup and C
