@@ -1,6 +1,6 @@
-site_name: RAS 304 Khunn's Data Sheet 
-site_url: https://ras-embedded-systems.github.io/RAS304DataSheetTemplate/
-repo_url: https://github.com/ras-embedded-systems/RAS304DataSheetTemplate
+site_name: RAS 304 Khunn's Data Sheet
+site_url: https://wanderer-annoy.github.io/khunoo_RAS304_F26/
+repo_url: https://github.com/Wanderer-Annoy/khunoo_RAS304_F26
 edit_uri: edit/main/docs/
 theme:
   name: material
@@ -16,20 +16,17 @@ theme:
   features:
     - navigation.tabs
     - navigation.tabs.sticky
-    - toc.follow    
+    - toc.follow
     - navigation.top
     - navigation.path
     - navigation.indexes
     - navigation.prune
     - content.action.edit
     - navigation.footer
-#    - navigation.sections
-#    - navigation.expand
-#    - navigation.instant # doesn't work that well
 
 markdown_extensions:
-  - attr_list #add attributes using curly brackets to images, see https://squidfunk.github.io/mkdocs-material/reference/images/
-  - md_in_html # see https://squidfunk.github.io/mkdocs-material/reference/images/
+  - attr_list
+  - md_in_html
   - footnotes
   - pymdownx.arithmatex:
       generic: true
@@ -44,22 +41,22 @@ draft_docs: |
   **/*_unpublished.md
   **/*_draft.md
   **/*_draft**
-  
+
 extra_css:
-  - stylesheets/extra.css  
+  - stylesheets/extra.css
 
 extra_javascript:
- - javascripts/mathjax.js
- - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
-    
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
 not_in_nav: |
   static
-  
-copyright: "Copyright &copy; 2025 team-name-here"
+
+copyright: "Copyright &copy; 2026 Team 105 - Khun Oo"
 
 extra:
   generator: false
   social:
     - icon: fontawesome/regular/file-code
-      link: /2025_fall
-      name: 2023 Site    
+      link: https://ras304-f26-105.github.io/RAS304-F26-105/
+      name: Team 105 Report
