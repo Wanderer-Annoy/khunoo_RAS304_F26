@@ -1043,6 +1043,73 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Power Budget">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#final-power-budget-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Final Power Budget Summary
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Final Power Budget Summary">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#major-powered-components-vlogic-rail-5-v-input-from-power-board-p1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Major Powered Components &amp; VLOGIC Rail (+5 V Input from Power Board P1)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#external-power-source-allocation-team-105-power-board" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        External Power Source Allocation (Team 105 Power Board)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#communication-power-interfaces" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Communication &amp; Power Interfaces
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#conclusions-design-takeaways" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Conclusions &amp; Design Takeaways
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
     </ul>
@@ -1286,6 +1353,73 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Power Budget">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#final-power-budget-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Final Power Budget Summary
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Final Power Budget Summary">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#major-powered-components-vlogic-rail-5-v-input-from-power-board-p1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Major Powered Components &amp; VLOGIC Rail (+5 V Input from Power Board P1)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#external-power-source-allocation-team-105-power-board" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        External Power Source Allocation (Team 105 Power Board)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#communication-power-interfaces" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Communication &amp; Power Interfaces
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#conclusions-design-takeaways" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Conclusions &amp; Design Takeaways
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1543,8 +1677,140 @@ The PIC18F57Q43 Curiosity Nano coordinates incoming trigger and scanning informa
 <li>External power source information</li>
 <li>Remaining-current calculations</li>
 </ul>
-<p>Values marked <strong>TBD</strong> will be updated as the schematic, component selections, and Power Board specifications are finalized.</p>
 <hr />
+<h3 id="final-power-budget-summary">Final Power Budget Summary</h3>
+<h4 id="major-powered-components-vlogic-rail-5-v-input-from-power-board-p1">Major Powered Components &amp; VLOGIC Rail (<code>+5 V</code> Input from Power Board <code>P1</code>)</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Component Name</th>
+<th style="text-align: left;">Part Number</th>
+<th style="text-align: left;">Supply Voltage</th>
+<th style="text-align: center;">Qty.</th>
+<th style="text-align: center;">Max Current (mA)</th>
+<th style="text-align: center;">Total Current (mA)</th>
+<th style="text-align: left;">Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">PIC18F57Q43 Curiosity Nano</td>
+<td style="text-align: left;"><code>DM164150</code></td>
+<td style="text-align: left;">+5 V VIN (3.3 V onboard logic)</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">100</td>
+<td style="text-align: center;">100</td>
+<td style="text-align: left;">Active MCU running UART1/2/3, scan math, and status LEDs</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Subtotal Required Current</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;"><strong>100</strong></td>
+<td style="text-align: left;">Sum of active board components</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Safety Margin (25%)</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;"><strong>25</strong></td>
+<td style="text-align: left;"><code>100 mA × 0.25</code> per course template</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Total Required Current (with Margin)</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;"><strong>125</strong></td>
+<td style="text-align: left;"><code>100 mA × 1.25</code> worst-case budget</td>
+</tr>
+</tbody>
+</table>
+<h4 id="external-power-source-allocation-team-105-power-board">External Power Source Allocation (Team 105 Power Board)</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Parameter</th>
+<th style="text-align: left;">Specification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>External Source</strong></td>
+<td style="text-align: left;">Team 105 Power Board (<code>+5 V LOGIC</code> output via <code>J4</code> to Data Collection <code>P1</code>)[cite: 30, 32, 52]</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Supplied Voltage</strong></td>
+<td style="text-align: left;">+5 V DC regulated (<code>VLOGIC</code> / <code>GND</code>)[cite: 30, 52]</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Available Rail Current</strong></td>
+<td style="text-align: left;">300 mA (Team Power Board <code>+5 V LOGIC</code> rail limit)[cite: 32]</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Total Required Current (with 25% Margin)</strong></td>
+<td style="text-align: left;">125 mA</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Remaining Current Headroom</strong></td>
+<td style="text-align: left;"><strong>175 mA</strong> (<code>300 mA − 125 mA</code>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Onboard Local Battery / Primary Regulator</strong></td>
+<td style="text-align: left;">None (centralized on Team Power Board; Curiosity Nano onboard LDO regulates 5 V to 3.3 V)[cite: 52, 53]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="communication-power-interfaces">Communication &amp; Power Interfaces</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Connector</th>
+<th style="text-align: left;">Connected Subsystem</th>
+<th style="text-align: left;">Interface</th>
+<th style="text-align: left;">Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>P1</strong></td>
+<td style="text-align: left;">Team Power Board (<code>J4</code>)</td>
+<td style="text-align: left;"><code>VLOGIC (+5 V)</code> / <code>GND</code></td>
+<td style="text-align: left;">Dedicated regulated power input for the Data Collection Board[cite: 32, 52]</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>J1</strong></td>
+<td style="text-align: left;">Trigger Board</td>
+<td style="text-align: left;">UART <code>TX</code> / <code>RX</code></td>
+<td style="text-align: left;">Receives scan requests and trigger events[cite: 51]</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>J2</strong></td>
+<td style="text-align: left;">Laser / Scanning Board</td>
+<td style="text-align: left;">UART <code>TX</code> / <code>RX</code></td>
+<td style="text-align: left;">Exchanges LiDAR distance and scanning data[cite: 51]</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>J3</strong></td>
+<td style="text-align: left;">Interpretation Board</td>
+<td style="text-align: left;">UART <code>TX</code> / <code>RX</code></td>
+<td style="text-align: left;">Transmits buffered scan packets for audio/haptic alerts[cite: 43, 51]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="conclusions-design-takeaways">Conclusions &amp; Design Takeaways</h3>
+<ul>
+<li><strong>Sufficient Rail Headroom:</strong> With a worst-case budgeted draw of <strong>125 mA</strong> (including the 25% safety margin) against the Power Board's <strong>300 mA</strong> <code>+5 V LOGIC</code> allocation, the Data Collection Board leaves <strong>175 mA</strong> of unused current margin and does not overload the shared supply[cite: 32, 50].</li>
+<li><strong>9 V vs. 5 V Supply Alignment Lesson:</strong> Earlier team miscommunication led to assuming a 9 V supply path rather than leveraging the Power Board's regulated +5 V logic output, requiring schematic and PCB revisions (<code>Data_Collection_Board_v1_1_Revised.zip</code>)[cite: 26, 28, 30]. Confirming exact rail voltages (<code>+5 V LOGIC</code> vs. <code>+12 V</code> pass-through) across boards before layout prevents unnecessary onboard regulation[cite: 28, 30].</li>
+<li><strong>Zero-Dollar On-Hand Execution:</strong> Because the Curiosity Nano includes onboard 3.3 V regulation and accepts +5 V directly from the Team Power Board (or USB during standalone bench testing), final system integration and verification were completed on a breadboard using existing on-hand materials at <strong>$0</strong> additional component cost.</li>
+</ul>
 
 
 
