@@ -19,7 +19,7 @@ for<br>
 ## Introduction
 
 - This is the individual hardware datasheet and final project documentation repository for **Khun Oo** on **Team 105** for **RAS 304** (Embedded Systems).
-- It presents the hardware design progression for the **Data Collection Board v1.1**—including schematic updates, PCB revisions, DRC reports, and firmware/MCC files—with links to the [Team 105 Report Website](https://ras304-f26-105.github.io/RAS304-F26-105/) and [Team Report](https://embedded-systems-design.github.io/EGR304TeamTemplate/).
+- It presents the hardware design progression for the **Data Collection Board v1.1**—including schematic updates, PCB revisions, DRC reports, and firmware/MCC files—with links to the [Team 105 Report Website](https://ras304-f26-105.github.io/RAS304-F26-105/) and [Team Report](https://embedded-systems-design.github.io/EGR304TeamFinal/).
 
 ### Project Summary
 
@@ -41,5 +41,5 @@ for<br>
 - **Power Budget:** Updated power budget table using the course template, power-draw estimation notes, and the takeaway that on-hand materials could accomplish the setup at zero dollars.
 - **Schematic Design & PCB:** Inline rasterized PNG/JPG image on the page, high-resolution PDFs (`Data Collection Board v1.1.pdf`, `Data Collection Board.pdf`), Gerber layers, DRC reports, and `Data_Collection_Board_v1_1_Revised.zip` hosted directly in the repository.
 - **Hardware V2.0:** Hardware Version 2.0 improvements grounded in the schematic, lessons from the 9 V/5 V power revision, and practical execution on a breadboard.
-- **Resources:** Repository-hosted `.zip` archives for the MPLAB X / MCC code (`DataCollection_MCC.zip`), revised ECAD/Gerber package (`Data_Collection_Board_v1_1_Revised.zip`), and any 3D-printed part CAD files
-- 
+- **Resources:** Repository-hosted `.zip` archives for the MPLAB X / MCC code [*DataCollection_MCC.zip*](DataCollection_MCC.zip), revised ECAD/Gerber package [*Data_Collection_Board_v1_1_Revised.zip*](Data_Collection_Board_v1_1_Revised.zip), and any 3D-printed part CAD files
+  
